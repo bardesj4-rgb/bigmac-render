@@ -4,7 +4,7 @@ on:
 jobs:
   parte:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 358
     strategy:
       fail-fast: false
       matrix:
@@ -18,6 +18,7 @@ jobs:
           mkdir -p /tmp/b && tar -xJf b.tar.xz -C /tmp/b && rm b.tar.xz
           nproc; free -g
       - name: Render
+        timeout-minutes: 335
         run: |
           CU=$(python3 -c "print(','.join(str(f) for f in range(1,2206) if (f-1)%20==${{ matrix.i }}))")
           mkdir -p cuadros

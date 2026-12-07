@@ -1,0 +1,3 @@
+cuchillo | Kitchen Knife | LucasPresoto | CC Attribution | https://sketchfab.com/3d-models/kitchen-knife-0ef34fcb29ac42dcb6ba9e466d5b8d77
+texturas | oak_veneer_01, plywood | Poly Haven | CC0
+hdri | studio_small_09 | Poly Haven | CC0
